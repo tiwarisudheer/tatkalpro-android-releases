@@ -1,0 +1,13 @@
+{
+  "latest": "1.0.0",
+  "version_code": 503382,
+  "min_supported": "1.0.0",
+  "blocked": [],
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.0/TatkalPro_v1.0.0.apk",
+  "sha256": "bd23314594b0ff58fd60c2ec8a8217273afdff5d6ee57471c69ce332a4aeac22",
+  "notes": "First release of TatkalPro for Android with licensing.\n\n- 5 free booking runs, then a one-time \u20b91499 lifetime licence (works on 2 phones)\n- Licence screen: free bookings left, Buy, Activate, Device ID, help on WhatsApp\n- In-app updates: the app tells you when a new version is ready and installs it",
+  "rollback": {
+    "version": null,
+    "deploy_sha": "07169d1900806fe4c81862fdac166a74f102de5a"
+  }
+}
