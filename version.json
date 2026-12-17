@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.5",
-  "version_code": 504811,
+  "latest": "1.0.6",
+  "version_code": 505125,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.5/TatkalPro_v1.0.5.apk",
-  "sha256": "ffca8b8c8be6cd2184f2df85195175da11924820eaef7931572021065a58e770",
-  "notes": "\u2022 Fixed: after payment the agent now always picks up IRCTC's \"Ticket booked\" page, saves the PNR to My Bookings and finishes \u2014 on both websites and every payment route (an eWallet booking used to leave it waiting on \"Tap Make Payment\")\n\u2022 New: cancel a booked ticket from My Bookings \u2014 Cancel ticket button on each booking, or Cancel by PNR. The app shows IRCTC's refund and asks you before cancelling\n\u2022 New: add a ticket you booked earlier to My Bookings by its PNR",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.6/TatkalPro_v1.0.6.apk",
+  "sha256": "4da148ba98c33dfe6063261685b1416ec5d69180c09379c109cc0f7e477648d6",
+  "notes": "\u2022 Fixed (old IRCTC website): the agent now selects the availability cell and presses Book Now again \u2014 v1.0.4/1.0.5 could leave Book Now greyed out on phones\n\u2022 New: IRCTC eWallet in the app (You \u2192 IRCTC eWallet \u00b7 Add money) \u2014 see your balance, choose an amount, the agent fills IRCTC's Add Money page, you pay in your UPI/bank app, and the app shows your new balance. Works on the old and new website",
   "rollback": {
-    "version": "1.0.4",
-    "deploy_sha": "508a93deaba90b2271dcdc2c3a609b1df24837cd"
+    "version": "1.0.5",
+    "deploy_sha": "0a7f451afc39f4761bc42bba33c78bfd41a3c626"
   }
 }
