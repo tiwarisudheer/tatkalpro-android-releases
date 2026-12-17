@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.2",
-  "version_code": 503784,
+  "latest": "1.0.3",
+  "version_code": 504221,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.2/TatkalPro_v1.0.2.apk",
-  "sha256": "6a089e08f005dc858df25cda446c7438ac27bcfdeb4be8d49e895a611f5bd8f0",
-  "notes": "\u2022 Fixed: login on the new IRCTC website (the agent now presses the LOGIN button inside the login box)\n\u2022 Fixed: old IRCTC website closes the language popup and waits for you to type the captcha\n\u2022 The search starts only after login is confirmed\n\u2022 Fixed: a false 'IRCTC says' card during login",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.3/TatkalPro_v1.0.3.apk",
+  "sha256": "049d67101b75d8da7b2e9c8321f82dad5f682acfe62cea293009af22f74afe64",
+  "notes": "\u2022 Fixed: new IRCTC website login (opens the login box, fills your details and logs in)\n\u2022 Fixed: old IRCTC website no longer waits on the train list \u2014 it refreshes availability and continues straight away\n\u2022 Fixed: taps on the train list / date cell land in the right place again",
   "rollback": {
-    "version": "1.0.1",
-    "deploy_sha": "27148aa08500646ecb342ac829e0bde12a0861ad"
+    "version": "1.0.2",
+    "deploy_sha": "bc12b02c57baff25b3991d22de5248d33582a6ae"
   }
 }
