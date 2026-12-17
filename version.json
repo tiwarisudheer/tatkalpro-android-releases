@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.1",
-  "version_code": 503485,
+  "latest": "1.0.2",
+  "version_code": 503784,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.1/TatkalPro_v1.0.1.apk",
-  "sha256": "9b5e5547b7b46a0bdcfaef80a0a6bfc127dd816713fc986938f036e3925e2658",
-  "notes": "\u2022 All payment options from the desktop app: IRCTC eWallet balance (fastest), eWallet top-up by card or UPI, Credit/Debit card, BHIM/UPI, PhonePe, Google Pay, Paytm, Net Banking \u2014 on both IRCTC websites\n\u2022 New: use eWallet balance first when it covers the fare\n\u2022 The screen now follows the agent step by step with a highlight, and the field you type in stays visible above the keyboard\n\u2022 If IRCTC logs you out the agent logs in again and carries on; if IRCTC rejects a detail it asks you to fix it and resumes from there; a failed payment can be retried\n\u2022 New booking screen with live progress, timer and ticket card\n\u2022 Your IRCTC login and card details are now kept in Android's encrypted storage",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.2/TatkalPro_v1.0.2.apk",
+  "sha256": "6a089e08f005dc858df25cda446c7438ac27bcfdeb4be8d49e895a611f5bd8f0",
+  "notes": "\u2022 Fixed: login on the new IRCTC website (the agent now presses the LOGIN button inside the login box)\n\u2022 Fixed: old IRCTC website closes the language popup and waits for you to type the captcha\n\u2022 The search starts only after login is confirmed\n\u2022 Fixed: a false 'IRCTC says' card during login",
   "rollback": {
-    "version": "1.0.0",
-    "deploy_sha": "3ce7a6ff816ad0ca237b000760c6a8de676d6c58"
+    "version": "1.0.1",
+    "deploy_sha": "27148aa08500646ecb342ac829e0bde12a0861ad"
   }
 }
