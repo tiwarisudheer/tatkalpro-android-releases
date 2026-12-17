@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.4",
-  "version_code": 504657,
+  "latest": "1.0.5",
+  "version_code": 504811,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.4/TatkalPro_v1.0.4.apk",
-  "sha256": "83041ed8dd804b51e831586e3a9eba374586ef7bf29e495c232579e193990738",
-  "notes": "\u2022 New IRCTC website: complete booking now works end to end \u2014 class refresh, BOOK, booking confirmation, new passenger panel, Calculate Fare, review and payment\n\u2022 New website: removes passengers left over from an earlier attempt before adding yours (IRCTC was rejecting the fare)\n\u2022 New website: waits through IRCTC's \"Fetching the latest fares\" screen instead of pressing Calculate Fare again\n\u2022 Both websites: no more double taps \u2014 fixes IRCTC's \"double clicked\" and \"Do not submit multiple request\" errors on Book Now and passenger Continue\n\u2022 Payment retry now works if you come back to the payment page",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.5/TatkalPro_v1.0.5.apk",
+  "sha256": "ffca8b8c8be6cd2184f2df85195175da11924820eaef7931572021065a58e770",
+  "notes": "\u2022 Fixed: after payment the agent now always picks up IRCTC's \"Ticket booked\" page, saves the PNR to My Bookings and finishes \u2014 on both websites and every payment route (an eWallet booking used to leave it waiting on \"Tap Make Payment\")\n\u2022 New: cancel a booked ticket from My Bookings \u2014 Cancel ticket button on each booking, or Cancel by PNR. The app shows IRCTC's refund and asks you before cancelling\n\u2022 New: add a ticket you booked earlier to My Bookings by its PNR",
   "rollback": {
-    "version": "1.0.3",
-    "deploy_sha": "778863ac16e9037621815980709e28cd53bf63b3"
+    "version": "1.0.4",
+    "deploy_sha": "508a93deaba90b2271dcdc2c3a609b1df24837cd"
   }
 }
