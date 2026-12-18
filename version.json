@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.6",
-  "version_code": 505125,
+  "latest": "1.0.8",
+  "version_code": 505865,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.6/TatkalPro_v1.0.6.apk",
-  "sha256": "4da148ba98c33dfe6063261685b1416ec5d69180c09379c109cc0f7e477648d6",
-  "notes": "\u2022 Fixed (old IRCTC website): the agent now selects the availability cell and presses Book Now again \u2014 v1.0.4/1.0.5 could leave Book Now greyed out on phones\n\u2022 New: IRCTC eWallet in the app (You \u2192 IRCTC eWallet \u00b7 Add money) \u2014 see your balance, choose an amount, the agent fills IRCTC's Add Money page, you pay in your UPI/bank app, and the app shows your new balance. Works on the old and new website",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.8/TatkalPro_v1.0.8.apk",
+  "sha256": "8e77bbc6483e497c751a99e38f9c34297297c8846406fa7a84b19780d2eb4eff",
+  "notes": "Fix for IRCTC \"Access Denied\" and \"Sorry! Please try again\" at Tatkal time (both websites).\n- Uses your phone's real browser identity\n- Logs in 5 minutes early so IRCTC already trusts the session at 10:00\n- Never reloads repeatedly; recovers through IRCTC's own login link\n- If IRCTC blocks the connection: stops, asks you to switch network, then loads once",
   "rollback": {
-    "version": "1.0.5",
-    "deploy_sha": "0a7f451afc39f4761bc42bba33c78bfd41a3c626"
+    "version": "1.0.6",
+    "deploy_sha": "5374d3d37f26bc6cb0a8f34c63390f0e5849e620"
   }
 }
