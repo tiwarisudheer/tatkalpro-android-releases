@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.8",
-  "version_code": 505865,
+  "latest": "1.0.9",
+  "version_code": 507882,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.8/TatkalPro_v1.0.8.apk",
-  "sha256": "8e77bbc6483e497c751a99e38f9c34297297c8846406fa7a84b19780d2eb4eff",
-  "notes": "Fix for IRCTC \"Access Denied\" and \"Sorry! Please try again\" at Tatkal time (both websites).\n- Uses your phone's real browser identity\n- Logs in 5 minutes early so IRCTC already trusts the session at 10:00\n- Never reloads repeatedly; recovers through IRCTC's own login link\n- If IRCTC blocks the connection: stops, asks you to switch network, then loads once",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.9/TatkalPro_v1.0.9.apk",
+  "sha256": "238cf8e8ee94320d0dbff00dd453b50b1c7d7364a69d7912d44302129c4a7462",
+  "notes": "TatkalPro now uses the Firefox browser engine inside the app, so IRCTC sees an ordinary Firefox for Android visitor (fixes Access Denied at Tatkal time).\n- Automatic mode: Start booking schedules instead of starting early\n- Book Now keeps retrying like the desktop app when IRCTC is busy\n- If the train is not in the results, the app asks you\n- You > In-app browser: switch back to Android WebView if needed",
   "rollback": {
-    "version": "1.0.6",
-    "deploy_sha": "5374d3d37f26bc6cb0a8f34c63390f0e5849e620"
+    "version": "1.0.8",
+    "deploy_sha": "6f0a9034e01a37530e238030ed43679aefef7768"
   }
 }
