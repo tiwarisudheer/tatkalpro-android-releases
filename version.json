@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.9",
-  "version_code": 507882,
+  "latest": "1.0.10",
+  "version_code": 508005,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.9/TatkalPro_v1.0.9.apk",
-  "sha256": "238cf8e8ee94320d0dbff00dd453b50b1c7d7364a69d7912d44302129c4a7462",
-  "notes": "TatkalPro now uses the Firefox browser engine inside the app, so IRCTC sees an ordinary Firefox for Android visitor (fixes Access Denied at Tatkal time).\n- Automatic mode: Start booking schedules instead of starting early\n- Book Now keeps retrying like the desktop app when IRCTC is busy\n- If the train is not in the results, the app asks you\n- You > In-app browser: switch back to Android WebView if needed",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.10/TatkalPro_v1.0.10.apk",
+  "sha256": "c9b3e0401c9a24fd844cbb0ff803812613957c1416db9f6b5be4cf575b60b6b7",
+  "notes": "Fixes and improvements\n- Train search now works reliably on both IRCTC websites\n- Automatic: logs in 2 minutes before opening (09:58 / 10:58) and searches at your chosen second\n- Manual: starts and searches immediately\n- Faster journey form filling on the old website",
   "rollback": {
-    "version": "1.0.8",
-    "deploy_sha": "6f0a9034e01a37530e238030ed43679aefef7768"
+    "version": "1.0.9",
+    "deploy_sha": "bef1139b1d2772c2316fbe9f07073f961d8907eb"
   }
 }
