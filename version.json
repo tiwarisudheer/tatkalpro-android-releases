@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.13",
-  "version_code": 508473,
+  "latest": "1.0.14",
+  "version_code": 508775,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.13/TatkalPro_v1.0.13.apk",
-  "sha256": "c98d259b7fb4a0d472a6d30227119ba388d819973df5ae8ccfb8a639f624957c",
-  "notes": "Fixes and improvements\n- Train search and booking work on both IRCTC websites\n- Card payments: details filled automatically on the IRCTC payment page\n- PhonePe / Google Pay: the app no longer reopens the payment app repeatedly\n- Always selects \"Book only if confirm berths are allotted\"\n- Ticket cancellation works on the old IRCTC website\n- Automatic: logs in at 09:58 / 10:58 and searches at your chosen second; Manual starts immediately",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.14/TatkalPro_v1.0.14.apk",
+  "sha256": "0e71607313ff7be6228d7999fa9d41cb1e1fd092c2d8617ce64961e3c87b1258",
+  "notes": "What's new\n- Free trial: 2 days of unlimited bookings, starting from your first booking\n- Password and card details: tap the eye to see what you typed\n- Card details are checked before saving (number, expiry MM/YY, CVV, name) and shown as a saved card\n- Clear popup if a detail needs fixing before booking starts",
   "rollback": {
-    "version": "1.0.10",
-    "deploy_sha": "ce560a8b8db5884dce6ba7c89a70e4442efffdb2"
+    "version": "1.0.13",
+    "deploy_sha": "0e9fb7962bea0e7839a595d1f7bf98188d6a7d11"
   }
 }
