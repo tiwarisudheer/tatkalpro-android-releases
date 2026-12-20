@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.15",
-  "version_code": 508987,
+  "latest": "1.0.16",
+  "version_code": 509556,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.15/TatkalPro_v1.0.15.apk",
-  "sha256": "306d9c613d0d403bc97135c909394dccb645cd6477a9c22337091a25c9573a4f",
-  "notes": "What's new\n- New Payment screen: choose eWallet, BHIM/UPI, Credit Card, Debit Card, Net Banking or eWallet top-up\n- BHIM/UPI: pick IRCTC iPay, PhonePe, Paytm, Paytm UPI, PayU, Google Pay or Amazon Pay\n- Pay using QR: the QR opens big with Save and Share, so any phone can scan and pay\n- Pay using UPI app or UPI ID request\n- Adding a passenger: the form now stays above the keyboard",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.16/TatkalPro_v1.0.16.apk",
+  "sha256": "957086946aa18fcbd22a9c55d6f5a102700e81f2d0a7f082c26fbe132ff6f67a",
+  "notes": "What's new\n- Pay using QR now works on both websites \u2014 PhonePe recommended for QR\n- QR opens big with Save, Share and \"Pay on this phone instead\"\n- BHIM/UPI payments open the right UPI options on every gateway\n- Ticket cancellation fixed on the old website",
   "rollback": {
-    "version": "1.0.14",
-    "deploy_sha": "f5741bf1599c328a79e1583a444f8c90cb2392e9"
+    "version": "1.0.15",
+    "deploy_sha": "3a8af97630a63d31116e10b8dcba4cf5a3bc65aa"
   }
 }
