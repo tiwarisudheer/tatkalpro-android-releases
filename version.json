@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.14",
-  "version_code": 508775,
+  "latest": "1.0.15",
+  "version_code": 508987,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.14/TatkalPro_v1.0.14.apk",
-  "sha256": "0e71607313ff7be6228d7999fa9d41cb1e1fd092c2d8617ce64961e3c87b1258",
-  "notes": "What's new\n- Free trial: 2 days of unlimited bookings, starting from your first booking\n- Password and card details: tap the eye to see what you typed\n- Card details are checked before saving (number, expiry MM/YY, CVV, name) and shown as a saved card\n- Clear popup if a detail needs fixing before booking starts",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.15/TatkalPro_v1.0.15.apk",
+  "sha256": "306d9c613d0d403bc97135c909394dccb645cd6477a9c22337091a25c9573a4f",
+  "notes": "What's new\n- New Payment screen: choose eWallet, BHIM/UPI, Credit Card, Debit Card, Net Banking or eWallet top-up\n- BHIM/UPI: pick IRCTC iPay, PhonePe, Paytm, Paytm UPI, PayU, Google Pay or Amazon Pay\n- Pay using QR: the QR opens big with Save and Share, so any phone can scan and pay\n- Pay using UPI app or UPI ID request\n- Adding a passenger: the form now stays above the keyboard",
   "rollback": {
-    "version": "1.0.13",
-    "deploy_sha": "0e9fb7962bea0e7839a595d1f7bf98188d6a7d11"
+    "version": "1.0.14",
+    "deploy_sha": "f5741bf1599c328a79e1583a444f8c90cb2392e9"
   }
 }
