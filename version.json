@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.18",
-  "version_code": 510946,
+  "latest": "1.0.19",
+  "version_code": 511064,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.18/TatkalPro_v1.0.18.apk",
-  "sha256": "8b27a5c68de7c6b0e1527f6cd42cae5cee220b171e6c2ddce0158658ebb78a7a",
-  "notes": "What's new\n- New Live Seats tab: every train between two stations with class-wise Tatkal or General seats in one place, one Refresh for all, saved until you clear it\n- Tap a class in Live Seats to fill that train in your Journey Planner\n- All IRCTC classes: FC, Anubhuti (EA), Vistadome (EV, VC, VS) added\n- New quota: Lower Berth / Sr. Citizen\n- eWallet Add money: payment option is now selected properly",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.19/TatkalPro_v1.0.19.apk",
+  "sha256": "c08c764647de751e06a6cc6328a5d848e81aa96c682ba30091175a495a7be973",
+  "notes": "What's new\n- Live Seats: Tatkal and General boards are each kept until you tap Clear\n- eWallet Add money: pay by scanning a UPI QR in the app (save, share, or pay on this phone)\n- eWallet: success is shown only when your balance really goes up\n- New app icon",
   "rollback": {
-    "version": "1.0.17",
-    "deploy_sha": "a2c138863ffa4a80cfae2f61935888843f9d34c6"
+    "version": "1.0.18",
+    "deploy_sha": "c610ab36deedac9885940d2c23039fc8515e1d72"
   }
 }
