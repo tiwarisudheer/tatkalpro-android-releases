@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.16",
-  "version_code": 509556,
+  "latest": "1.0.17",
+  "version_code": 510140,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.16/TatkalPro_v1.0.16.apk",
-  "sha256": "957086946aa18fcbd22a9c55d6f5a102700e81f2d0a7f082c26fbe132ff6f67a",
-  "notes": "What's new\n- Pay using QR now works on both websites \u2014 PhonePe recommended for QR\n- QR opens big with Save, Share and \"Pay on this phone instead\"\n- BHIM/UPI payments open the right UPI options on every gateway\n- Ticket cancellation fixed on the old website",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.17/TatkalPro_v1.0.17.apk",
+  "sha256": "540e56d4ac5536d2e7de7b83a78359826b1f47c5368a5f4899262c9f7b8d2d6c",
+  "notes": "What's new\n- PhonePe QR opens much faster on both websites",
   "rollback": {
-    "version": "1.0.15",
-    "deploy_sha": "3a8af97630a63d31116e10b8dcba4cf5a3bc65aa"
+    "version": "1.0.16",
+    "deploy_sha": "a7ae18e057af10d20e8f4d08d525d6a6b4bf4e47"
   }
 }
