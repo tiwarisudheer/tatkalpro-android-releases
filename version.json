@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.17",
-  "version_code": 510140,
+  "latest": "1.0.18",
+  "version_code": 510946,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.17/TatkalPro_v1.0.17.apk",
-  "sha256": "540e56d4ac5536d2e7de7b83a78359826b1f47c5368a5f4899262c9f7b8d2d6c",
-  "notes": "What's new\n- PhonePe QR opens much faster on both websites",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.18/TatkalPro_v1.0.18.apk",
+  "sha256": "8b27a5c68de7c6b0e1527f6cd42cae5cee220b171e6c2ddce0158658ebb78a7a",
+  "notes": "What's new\n- New Live Seats tab: every train between two stations with class-wise Tatkal or General seats in one place, one Refresh for all, saved until you clear it\n- Tap a class in Live Seats to fill that train in your Journey Planner\n- All IRCTC classes: FC, Anubhuti (EA), Vistadome (EV, VC, VS) added\n- New quota: Lower Berth / Sr. Citizen\n- eWallet Add money: payment option is now selected properly",
   "rollback": {
-    "version": "1.0.16",
-    "deploy_sha": "a7ae18e057af10d20e8f4d08d525d6a6b4bf4e47"
+    "version": "1.0.17",
+    "deploy_sha": "a2c138863ffa4a80cfae2f61935888843f9d34c6"
   }
 }
