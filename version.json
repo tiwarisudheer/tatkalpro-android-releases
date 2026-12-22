@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.19",
-  "version_code": 511064,
+  "latest": "1.0.20",
+  "version_code": 511596,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.19/TatkalPro_v1.0.19.apk",
-  "sha256": "c08c764647de751e06a6cc6328a5d848e81aa96c682ba30091175a495a7be973",
-  "notes": "What's new\n- Live Seats: Tatkal and General boards are each kept until you tap Clear\n- eWallet Add money: pay by scanning a UPI QR in the app (save, share, or pay on this phone)\n- eWallet: success is shown only when your balance really goes up\n- New app icon",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.20/TatkalPro_v1.0.20.apk",
+  "sha256": "9153dc0813ec4adb815e9ff44f47828617847d21f61537445ac399693b02be7b",
+  "notes": "What's new\n- New website booking: keeps trying like the classic website. Search again, Check Availability again, BOOK again until the passenger page opens, with IRCTC busy / not started / not allowed handled\n- New website: IRCTC popups are answered automatically and a stuck grey screen is cleared\n- New website: if IRCTC logs out midway, the app signs in again and continues\n- Live Seats signs in to IRCTC by itself with your saved login",
   "rollback": {
-    "version": "1.0.18",
-    "deploy_sha": "c610ab36deedac9885940d2c23039fc8515e1d72"
+    "version": "1.0.19",
+    "deploy_sha": "fc05b4ae777011eb065d0a699d2ac3e4436ac51f"
   }
 }
