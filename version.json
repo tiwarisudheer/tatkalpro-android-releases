@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.20",
-  "version_code": 511596,
+  "latest": "1.0.21",
+  "version_code": 512160,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.20/TatkalPro_v1.0.20.apk",
-  "sha256": "9153dc0813ec4adb815e9ff44f47828617847d21f61537445ac399693b02be7b",
-  "notes": "What's new\n- New website booking: keeps trying like the classic website. Search again, Check Availability again, BOOK again until the passenger page opens, with IRCTC busy / not started / not allowed handled\n- New website: IRCTC popups are answered automatically and a stuck grey screen is cleared\n- New website: if IRCTC logs out midway, the app signs in again and continues\n- Live Seats signs in to IRCTC by itself with your saved login",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.21/TatkalPro_v1.0.21.apk",
+  "sha256": "dc73c96ecdb21036d0c35f9e0e836b46f416e7e114893510886ec60a71e462b6",
+  "notes": "What's new\n- Live Seats shows the correct seats and fare for every class, plus journey time\n- Card payment: expiry month and year now filled on IRCTC payment page (MM / YYYY)\n- Automatic schedule: choose the Search minute and second (00-59) from dropdowns, for AC and non-AC\n- New payment option: Razorpay (BHIM / UPI) on both IRCTC websites - pay by QR or UPI app",
   "rollback": {
-    "version": "1.0.19",
-    "deploy_sha": "fc05b4ae777011eb065d0a699d2ac3e4436ac51f"
+    "version": "1.0.20",
+    "deploy_sha": "94cab93cccc81c359fb05c0b540ae9ce6af30832"
   }
 }
