@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.22",
-  "version_code": 512420,
+  "latest": "1.0.23",
+  "version_code": 513156,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.22/TatkalPro_v1.0.22.apk",
-  "sha256": "3d97503ce2e7206438b426d90821cc00769ec37396f1b8fc15bfd9e7ab48b1f0",
-  "notes": "What's new\n- Live Seats: each class now shows its own correct seats and fare\n- Live Seats: choose All classes or one class to check\n- Razorpay: payment QR now opens in the app",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.23/TatkalPro_v1.0.23.apk",
+  "sha256": "bb23a18e2e7fa391745065f5239f682a604a29e5069bfc4d8a97d6cda9dcf3da",
+  "notes": "What's new\n- New: Live Train Status - live position, delay, platform, coach position and every station on the route\n- New: PNR Status - booking and current status, coach and berth for every passenger\n- Faster booking: Search, Book Now and Continue retried every 2 seconds on both IRCTC websites\n- Faster filling of passenger details\n- New website: \"I don't want Food\" ticked correctly when all passengers choose No meal\n- Premium Tatkal and Tatkal quota always picked correctly\n- Live Seats: faster checks, REGRET shown as IRCTC shows it",
   "rollback": {
-    "version": "1.0.21",
-    "deploy_sha": "c7a08ea5515eb3c243e16d948a430902c5edbb75"
+    "version": "1.0.22",
+    "deploy_sha": "75ee46ff28246207aab1be55c275c65a06897d83"
   }
 }
