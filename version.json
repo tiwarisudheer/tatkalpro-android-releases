@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.24",
-  "version_code": 517573,
+  "latest": "1.0.25",
+  "version_code": 517805,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.24/TatkalPro_v1.0.24.apk",
-  "sha256": "10755a527128158153f1a85fd32c6ea55b19a410f956d3b8c4173b964e51a3c3",
-  "notes": "What's new\n- UPI payments: PhonePe and Google Pay, by QR or your UPI app\n- After paying in your UPI app, TatkalPro waits for IRCTC's confirmation and shows the result in My Bookings\n- Payment apps open reliably from the payment page\n- Any train number can be searched, including new and renumbered trains\n- PNR Status and Live Train Status: recent searches easier to read\n- RailOne booking: coming soon",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.25/TatkalPro_v1.0.25.apk",
+  "sha256": "5fa1d6c88e1bdf73fde00aa95681ab1a5a66816a721cc0e982b0a7a788f623e2",
+  "notes": "What's new\n- New website: stations picked correctly, including renamed stations like Mumbai CSMT, Prayagraj, Pt Deen Dayal Upadhyaya, Rani Kamalapati and Virangana Lakshmibai Jhansi\n- Station list updated with current station names",
   "rollback": {
-    "version": "1.0.23",
-    "deploy_sha": "a7bed0dfe6847fea261065410d92bc77a9689f62"
+    "version": "1.0.24",
+    "deploy_sha": "743fa0ad2d0816df2bb6892691d97955c35e1216"
   }
 }
