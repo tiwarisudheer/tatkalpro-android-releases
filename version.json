@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.25",
-  "version_code": 517805,
+  "latest": "1.0.26",
+  "version_code": 518794,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.25/TatkalPro_v1.0.25.apk",
-  "sha256": "5fa1d6c88e1bdf73fde00aa95681ab1a5a66816a721cc0e982b0a7a788f623e2",
-  "notes": "What's new\n- New website: stations picked correctly, including renamed stations like Mumbai CSMT, Prayagraj, Pt Deen Dayal Upadhyaya, Rani Kamalapati and Virangana Lakshmibai Jhansi\n- Station list updated with current station names",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.26/TatkalPro_v1.0.26.apk",
+  "sha256": "7c528ae05911170e0204db1ec8427d144a5a75f3cda4ce4e50a5c887f772ab50",
+  "notes": "What's new\n- Faster Book Now: tapped the moment IRCTC enables it, on both websites\n- Waiting-list and berth questions from IRCTC now wait for your Yes or No\n- Passenger limit: up to 6 for General, 4 for Tatkal and Premium Tatkal, with a clear warning\n- New website: all passengers filled for General bookings\n- Smoother passenger page on the old website",
   "rollback": {
-    "version": "1.0.24",
-    "deploy_sha": "743fa0ad2d0816df2bb6892691d97955c35e1216"
+    "version": "1.0.25",
+    "deploy_sha": "1ee541b944d8433cdd7cc3274ef72ec88cf3d9be"
   }
 }
