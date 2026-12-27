@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.26",
-  "version_code": 518794,
+  "latest": "1.0.27",
+  "version_code": 519463,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.26/TatkalPro_v1.0.26.apk",
-  "sha256": "7c528ae05911170e0204db1ec8427d144a5a75f3cda4ce4e50a5c887f772ab50",
-  "notes": "What's new\n- Faster Book Now: tapped the moment IRCTC enables it, on both websites\n- Waiting-list and berth questions from IRCTC now wait for your Yes or No\n- Passenger limit: up to 6 for General, 4 for Tatkal and Premium Tatkal, with a clear warning\n- New website: all passengers filled for General bookings\n- Smoother passenger page on the old website",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.27/TatkalPro_v1.0.27.apk",
+  "sha256": "19fd5a0e2e54a6d69fd4b35b1aff1ccb49c8f322b3b8b57e63f93278c1187dab",
+  "notes": "What's new\n- IRCTC new website: booking works again after IRCTC's latest site update\n- New: Book via RailOne (Beta) \u2014 logs in with your saved RailOne mPIN and fills your journey and passengers; you enter the Aadhaar OTP and pay by UPI QR or R-Wallet\n- Simpler Home: passengers and payment are now right on the Home screen\n- Journey changes on the RailOne screen and Home stay in sync",
   "rollback": {
-    "version": "1.0.25",
-    "deploy_sha": "1ee541b944d8433cdd7cc3274ef72ec88cf3d9be"
+    "version": "1.0.26",
+    "deploy_sha": "7f0fbfb5124fa20be3fa29ac041f19a00d9bf31a"
   }
 }
