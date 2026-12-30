@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.28",
-  "version_code": 522859,
+  "latest": "1.0.29",
+  "version_code": 522924,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.28/TatkalPro_v1.0.28.apk",
-  "sha256": "166f9059a4a0270da990d94db1c831038a9dc2d362c7198db7281318a2e19df9",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.29/TatkalPro_v1.0.29.apk",
+  "sha256": "182de89cea77a63ead68f4b1b1dc2390ab339f6953289d1fbd6a48ecb5a9b050",
   "notes": "What's new\n- More stations added, including SMVT Bengaluru (SMVB)\n- Can't find a station? Just type its code to add it yourself",
   "rollback": {
-    "version": "1.0.27",
-    "deploy_sha": "d14eb4f47927035d55c5dcc1b24c4a5e4e55831e"
+    "version": "1.0.28",
+    "deploy_sha": "4a364dcaae2ee6ac14af26f8589e0e0f28784aa3"
   }
 }
