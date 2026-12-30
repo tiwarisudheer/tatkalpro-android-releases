@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.27",
-  "version_code": 519463,
+  "latest": "1.0.28",
+  "version_code": 522859,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.27/TatkalPro_v1.0.27.apk",
-  "sha256": "19fd5a0e2e54a6d69fd4b35b1aff1ccb49c8f322b3b8b57e63f93278c1187dab",
-  "notes": "What's new\n- IRCTC new website: booking works again after IRCTC's latest site update\n- New: Book via RailOne (Beta) \u2014 logs in with your saved RailOne mPIN and fills your journey and passengers; you enter the Aadhaar OTP and pay by UPI QR or R-Wallet\n- Simpler Home: passengers and payment are now right on the Home screen\n- Journey changes on the RailOne screen and Home stay in sync",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.28/TatkalPro_v1.0.28.apk",
+  "sha256": "166f9059a4a0270da990d94db1c831038a9dc2d362c7198db7281318a2e19df9",
+  "notes": "What's new\n- More stations added, including SMVT Bengaluru (SMVB)\n- Can't find a station? Just type its code to add it yourself",
   "rollback": {
-    "version": "1.0.26",
-    "deploy_sha": "7f0fbfb5124fa20be3fa29ac041f19a00d9bf31a"
+    "version": "1.0.27",
+    "deploy_sha": "d14eb4f47927035d55c5dcc1b24c4a5e4e55831e"
   }
 }
