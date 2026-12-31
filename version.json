@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.29",
-  "version_code": 522924,
+  "latest": "1.0.30",
+  "version_code": 524531,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.29/TatkalPro_v1.0.29.apk",
-  "sha256": "182de89cea77a63ead68f4b1b1dc2390ab339f6953289d1fbd6a48ecb5a9b050",
-  "notes": "What's new\n- More stations added, including SMVT Bengaluru (SMVB)\n- Can't find a station? Just type its code to add it yourself",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.30/TatkalPro_v1.0.30.apk",
+  "sha256": "d77601a9cf81c7f6b096e2a763e88ad4277ec277618d30d80157ca326f545753",
+  "notes": "What's new\n- New site: booking no longer stops at the \"unfinished booking\" popup \u2014 the agent now continues on its own",
   "rollback": {
-    "version": "1.0.28",
-    "deploy_sha": "4a364dcaae2ee6ac14af26f8589e0e0f28784aa3"
+    "version": "1.0.29",
+    "deploy_sha": "af88c28f8a259276c7fe552d73574efab74f8906"
   }
 }
