@@ -1,13 +1,13 @@
 {
-  "latest": "1.0.30",
-  "version_code": 524531,
+  "latest": "1.0.31",
+  "version_code": 525130,
   "min_supported": "1.0.0",
   "blocked": [],
-  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.30/TatkalPro_v1.0.30.apk",
-  "sha256": "d77601a9cf81c7f6b096e2a763e88ad4277ec277618d30d80157ca326f545753",
-  "notes": "What's new\n- New site: booking no longer stops at the \"unfinished booking\" popup \u2014 the agent now continues on its own",
+  "apk_url": "https://github.com/tiwarisudheer/tatkalpro-android-releases/releases/download/v1.0.31/TatkalPro_v1.0.31.apk",
+  "sha256": "011afc76ad035b97078c94a44dbf51c1af5c01ae458e5288c2ae3d023752a484",
+  "notes": "What's new\n- New plans: 30-day pass \u20b9499 \u00b7 1 year \u20b92,499 \u00b7 Android + Windows combo \u20b93,999. Lifetime keys keep working exactly as before.\n- Coupons on the buy page; the price is shown before the UPI QR.\n- Renew with the same key \u2014 unused days are kept. The Licence screen shows \"valid till \u2026\", and the app reminds you 7 days before your plan ends.",
   "rollback": {
-    "version": "1.0.29",
-    "deploy_sha": "af88c28f8a259276c7fe552d73574efab74f8906"
+    "version": "1.0.30",
+    "deploy_sha": "0f46480b5ab95a59b51225462834e8df292928f9"
   }
 }
